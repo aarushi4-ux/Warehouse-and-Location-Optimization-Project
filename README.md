@@ -8,7 +8,7 @@ This project formulates and solves the **Capacitated Facility Location and Distr
 warehouse_optimization_project/
 ├── requirements.txt                  # Python dependencies
 ├── README.md                         # Setup and execution guide
-├── src/
+├── coding_files/
 │   ├── data_preparation.py           # Cleans Olist CSVs, computes Haversine distances & unit costs
 │   ├── milp_model.py                 # Formulates & solves the MILP (decision vars, objective, constraints)
 │   ├── baselines_and_sensitivity.py  # Evaluates non-optimal heuristics & runs 6 what-if scenarios
