@@ -1,0 +1,4 @@
+strategy,num_open,open_warehouses,total_fixed_cost,total_transport_cost,total_cost,savings_vs_baseline_usd,savings_pct
+Optimal MILP Solution,4,"WH_SP, WH_MG, WH_PR, WH_BA",465000.0,619429.48,1084429.48,0.0,0.0
+Baseline A: All-Open Greedy Nearest Assignment,5,"WH_SP, WH_RJ, WH_MG, WH_PR, WH_BA",590000.0,552372.37,1142372.37,57942.89,5.07
+"Baseline B: Southeast-Only 3-Hub Heuristic (SP, RJ, MG)",3,"WH_SP, WH_RJ, WH_MG",400000.0,734147.89,1134147.89,49718.41,4.38

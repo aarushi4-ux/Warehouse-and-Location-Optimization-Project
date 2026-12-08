@@ -1,0 +1,7 @@
+scenario,open_warehouses,num_open,fixed_cost,transport_cost,total_cost,cost_change_vs_base_pct
+Base Case (Optimal MILP),"WH_SP, WH_MG, WH_PR, WH_BA",4,465000.0,619429.48,1084429.48,0.0
+What-If 1A: Transport Cost +25% (Fuel Surge),"WH_SP, WH_MG, WH_PR, WH_BA",4,465000.0,774286.85,1239286.85,14.28
+What-If 1B: Transport Cost +50% (Severe Freight Spike),"WH_SP, WH_MG, WH_PR, WH_BA",4,465000.0,929144.22,1394144.22,28.56
+What-If 2: Fixed Lease Cost +30%,"WH_SP, WH_MG, WH_PR",3,487500.0,715377.73,1202877.73,10.92
+What-If 3: Warehouse Capacity -20%,"WH_SP, WH_RJ, WH_PR, WH_BA",4,480000.0,663534.48,1143534.48,5.45
+What-If 4: Peak Season Demand +20%,"WH_SP, WH_RJ, WH_PR, WH_BA",4,480000.0,775340.66,1255340.66,15.76

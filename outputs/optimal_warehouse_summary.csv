@@ -1,0 +1,6 @@
+warehouse_id,name,is_open,capacity,orders_shipped,utilization_pct,fixed_cost,transport_cost
+WH_SP,Sao Paulo Hub (SP),1,48000.0,44023.0,91.71,165000.0,221667.00419999997
+WH_RJ,Rio de Janeiro Hub (RJ),0,28000.0,0.0,0.0,0.0,0.0
+WH_MG,Belo Horizonte Hub (MG),1,26000.0,26000.0,100.0,110000.0,211433.06979999997
+WH_PR,Curitiba South Hub (PR),1,24000.0,13799.0,57.5,100000.0,123492.71349999998
+WH_BA,Salvador Northeast Hub (BA),1,18000.0,6112.0,33.96,90000.0,62836.691699999996

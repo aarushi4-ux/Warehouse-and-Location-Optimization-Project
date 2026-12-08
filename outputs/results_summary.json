@@ -1,0 +1,239 @@
+{
+  "total_delivered_orders": 96214,
+  "covered_orders": 89934,
+  "optimal_total_cost": 1084429.48,
+  "optimal_fixed_cost": 465000.0,
+  "optimal_transport_cost": 619429.48,
+  "open_warehouses": [
+    "WH_SP",
+    "WH_MG",
+    "WH_PR",
+    "WH_BA"
+  ],
+  "warehouse_summary": [
+    {
+      "warehouse_id": "WH_SP",
+      "name": "Sao Paulo Hub (SP)",
+      "is_open": 1,
+      "capacity": 48000.0,
+      "orders_shipped": 44023.0,
+      "utilization_pct": 91.71,
+      "fixed_cost": 165000.0,
+      "transport_cost": 221667.00419999997
+    },
+    {
+      "warehouse_id": "WH_RJ",
+      "name": "Rio de Janeiro Hub (RJ)",
+      "is_open": 0,
+      "capacity": 28000.0,
+      "orders_shipped": 0.0,
+      "utilization_pct": 0.0,
+      "fixed_cost": 0.0,
+      "transport_cost": 0.0
+    },
+    {
+      "warehouse_id": "WH_MG",
+      "name": "Belo Horizonte Hub (MG)",
+      "is_open": 1,
+      "capacity": 26000.0,
+      "orders_shipped": 26000.0,
+      "utilization_pct": 100.0,
+      "fixed_cost": 110000.0,
+      "transport_cost": 211433.06979999997
+    },
+    {
+      "warehouse_id": "WH_PR",
+      "name": "Curitiba South Hub (PR)",
+      "is_open": 1,
+      "capacity": 24000.0,
+      "orders_shipped": 13799.0,
+      "utilization_pct": 57.5,
+      "fixed_cost": 100000.0,
+      "transport_cost": 123492.71349999998
+    },
+    {
+      "warehouse_id": "WH_BA",
+      "name": "Salvador Northeast Hub (BA)",
+      "is_open": 1,
+      "capacity": 18000.0,
+      "orders_shipped": 6112.0,
+      "utilization_pct": 33.96,
+      "fixed_cost": 90000.0,
+      "transport_cost": 62836.691699999996
+    }
+  ],
+  "shipping_plan": {
+    "SP": {
+      "WH_SP": 40487.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 0.0,
+      "WH_BA": 0.0
+    },
+    "RJ": {
+      "WH_SP": 3536.0,
+      "WH_RJ": -0.0,
+      "WH_MG": 8801.0,
+      "WH_PR": 0.0,
+      "WH_BA": 0.0
+    },
+    "MG": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 11345.0,
+      "WH_PR": 0.0,
+      "WH_BA": 0.0
+    },
+    "RS": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 5341.0,
+      "WH_BA": 0.0
+    },
+    "PR": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 4912.0,
+      "WH_BA": 0.0
+    },
+    "SC": {
+      "WH_SP": -0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 3546.0,
+      "WH_BA": 0.0
+    },
+    "BA": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 0.0,
+      "WH_BA": 3248.0
+    },
+    "ES": {
+      "WH_SP": 0.0,
+      "WH_RJ": -0.0,
+      "WH_MG": 1989.0,
+      "WH_PR": 0.0,
+      "WH_BA": 0.0
+    },
+    "GO": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 1948.0,
+      "WH_PR": 0.0,
+      "WH_BA": 0.0
+    },
+    "DF": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 1917.0,
+      "WH_PR": 0.0,
+      "WH_BA": 0.0
+    },
+    "PE": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 0.0,
+      "WH_BA": 1589.0
+    },
+    "CE": {
+      "WH_SP": 0.0,
+      "WH_RJ": 0.0,
+      "WH_MG": 0.0,
+      "WH_PR": 0.0,
+      "WH_BA": 1275.0
+    }
+  },
+  "baseline_comparison": [
+    {
+      "strategy": "Optimal MILP Solution",
+      "num_open": 4,
+      "open_warehouses": "WH_SP, WH_MG, WH_PR, WH_BA",
+      "total_fixed_cost": 465000.0,
+      "total_transport_cost": 619429.48,
+      "total_cost": 1084429.48,
+      "savings_vs_baseline_usd": 0.0,
+      "savings_pct": 0.0
+    },
+    {
+      "strategy": "Baseline A: All-Open Greedy Nearest Assignment",
+      "num_open": 5,
+      "open_warehouses": "WH_SP, WH_RJ, WH_MG, WH_PR, WH_BA",
+      "total_fixed_cost": 590000.0,
+      "total_transport_cost": 552372.37,
+      "total_cost": 1142372.37,
+      "savings_vs_baseline_usd": 57942.89,
+      "savings_pct": 5.07
+    },
+    {
+      "strategy": "Baseline B: Southeast-Only 3-Hub Heuristic (SP, RJ, MG)",
+      "num_open": 3,
+      "open_warehouses": "WH_SP, WH_RJ, WH_MG",
+      "total_fixed_cost": 400000.0,
+      "total_transport_cost": 734147.89,
+      "total_cost": 1134147.89,
+      "savings_vs_baseline_usd": 49718.41,
+      "savings_pct": 4.38
+    }
+  ],
+  "sensitivity_analysis": [
+    {
+      "scenario": "Base Case (Optimal MILP)",
+      "open_warehouses": "WH_SP, WH_MG, WH_PR, WH_BA",
+      "num_open": 4,
+      "fixed_cost": 465000.0,
+      "transport_cost": 619429.48,
+      "total_cost": 1084429.48,
+      "cost_change_vs_base_pct": 0.0
+    },
+    {
+      "scenario": "What-If 1A: Transport Cost +25% (Fuel Surge)",
+      "open_warehouses": "WH_SP, WH_MG, WH_PR, WH_BA",
+      "num_open": 4,
+      "fixed_cost": 465000.0,
+      "transport_cost": 774286.85,
+      "total_cost": 1239286.85,
+      "cost_change_vs_base_pct": 14.28
+    },
+    {
+      "scenario": "What-If 1B: Transport Cost +50% (Severe Freight Spike)",
+      "open_warehouses": "WH_SP, WH_MG, WH_PR, WH_BA",
+      "num_open": 4,
+      "fixed_cost": 465000.0,
+      "transport_cost": 929144.22,
+      "total_cost": 1394144.22,
+      "cost_change_vs_base_pct": 28.56
+    },
+    {
+      "scenario": "What-If 2: Fixed Lease Cost +30%",
+      "open_warehouses": "WH_SP, WH_MG, WH_PR",
+      "num_open": 3,
+      "fixed_cost": 487500.0,
+      "transport_cost": 715377.73,
+      "total_cost": 1202877.73,
+      "cost_change_vs_base_pct": 10.92
+    },
+    {
+      "scenario": "What-If 3: Warehouse Capacity -20%",
+      "open_warehouses": "WH_SP, WH_RJ, WH_PR, WH_BA",
+      "num_open": 4,
+      "fixed_cost": 480000.0,
+      "transport_cost": 663534.48,
+      "total_cost": 1143534.48,
+      "cost_change_vs_base_pct": 5.45
+    },
+    {
+      "scenario": "What-If 4: Peak Season Demand +20%",
+      "open_warehouses": "WH_SP, WH_RJ, WH_PR, WH_BA",
+      "num_open": 4,
+      "fixed_cost": 480000.0,
+      "transport_cost": 775340.66,
+      "total_cost": 1255340.66,
+      "cost_change_vs_base_pct": 15.76
+    }
+  ]
+}
